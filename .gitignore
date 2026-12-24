@@ -1,0 +1,17 @@
+# Sensitive files and local VM artifacts
+*.psk
+*.key
+*.pem
+*.pfx
+*.sql
+*.sql.gz
+*.tar.gz
+.env
+.env.*
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+*.ova
+*.ovf
+*.nvram
