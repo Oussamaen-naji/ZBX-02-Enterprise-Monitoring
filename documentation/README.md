@@ -1,6 +1,6 @@
 # Technical report
 
-The French technical report covers phases P0–P8, architecture, implementation, controlled tests, limitations and references. The PDF is pending media transfer and confidentiality review.
+The French technical report covers phases P0–P8, architecture, implementation, controlled tests, limitations and references. [Download the full 82-page report (PDF)](ZBX_02%20%281%29.pdf). Upload presence and size confirmed; confidentiality and binary integrity review remain pending.
 
 | Phase | Status |
 |---|---|
