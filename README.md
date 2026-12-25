@@ -32,6 +32,7 @@ These are laboratory observations, not production SLA or statistical MTTR measur
 ## Repository
 - [Architecture](architecture/README.md)
 - [Technical documentation](documentation/README.md)
+- [Full French technical report (PDF, 82 pages)](documentation/ZBX_02%20%281%29.pdf)
 - [Configuration reference](configurations/README.md)
 - [Validation results](tests/README.md)
 - [Screenshots](screenshots/README.md)
@@ -41,4 +42,10 @@ These are laboratory observations, not production SLA or statistical MTTR measur
 Single site, self-signed certificate, SNMPv2c, no HA, no full restore test, no confirmed post-final-snapshot reboot test. Active Linux collection and dynamic map links are not independently validated. Grafana, Ansible and distributed monitoring are future improvements.
 
 ## Publication status
-Documentation and media are being prepared for publication. No live credentials or unsanitized appliance should be distributed.
+The report and screenshots are uploaded. Confidentiality review is pending; keep this repository private until cleared. No live credentials or unsanitized appliance should be distributed.
+
+## Selected evidence
+- [Dashboard availability](screenshots/P6_04_Dashboard_Availability.png)
+- [Network topology](screenshots/P6_02_Network_Topology.png)
+- [Final host status](screenshots/P7_08_Final_Host_Status.png)
+- [Incident recovery](screenshots/P5_04_Incident_Recovery.png)
